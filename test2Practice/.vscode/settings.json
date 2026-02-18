@@ -1,0 +1,10 @@
+{
+    "editor.suggest.selectionMode": "never",
+    "editor.autoIndentOnPaste": false,
+    "editor.dropIntoEditor.preferences": [
+
+    ],
+    "editor.quickSuggestions": {
+        "other": "off"
+    }
+}
