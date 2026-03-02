@@ -13,5 +13,5 @@ int BST :: width()
 		l=n;
 		n.clear();
 	}
-	return m;
+	return m;/////////
 }
